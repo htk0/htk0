@@ -15,7 +15,7 @@ https://htk0.github.io/atcoder/
 <!-- SPOTIFY_TOP_ARTISTS:START -->
 1. [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc)
 2. [Kabanagu](https://open.spotify.com/artist/5za1QX51X1jaDRmPL7Um7P)
-3. [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb)
-4. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
+3. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
+4. [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb)
 5. [Contact Sports](https://open.spotify.com/artist/3GlpFOtBi5BJeXAk5a1RAd)
 <!-- SPOTIFY_TOP_ARTISTS:END -->
