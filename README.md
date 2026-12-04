@@ -6,9 +6,9 @@ https://htk0.github.io/atcoder/
 <!-- SPOTIFY_TOP_TRACKS:START -->
 1. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
 2. [しくみ](https://open.spotify.com/track/5fslvZcP7aYbFRGWbDDqfq) - **Kabanagu**
-3. [芽](https://open.spotify.com/track/384ZyZsfshO20Yo37m8CfB) - **Kabanagu**
-4. [セプタム](https://open.spotify.com/track/002dVEcPXK4lgt3exXoM8V) - **iVy**
-5. [A horde sleeping underground](https://open.spotify.com/track/1A5xuk7awjYIEnD3EHOFFq) - **iVy**
+3. [セプタム](https://open.spotify.com/track/002dVEcPXK4lgt3exXoM8V) - **iVy**
+4. [芽](https://open.spotify.com/track/384ZyZsfshO20Yo37m8CfB) - **Kabanagu**
+5. [ラビット](https://open.spotify.com/track/2p9SL0ncS0ParHVp53MHjv) - **iVy**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
 ### 🧑‍🎤 Top Artists (Spotify)
