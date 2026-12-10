@@ -4,11 +4,11 @@ https://htk0.github.io/atcoder/
 
 ### 🎧 Recent Favorite Tracks (Spotify)
 <!-- SPOTIFY_TOP_TRACKS:START -->
-1. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
-2. [しくみ](https://open.spotify.com/track/5fslvZcP7aYbFRGWbDDqfq) - **Kabanagu**
-3. [A horde sleeping underground](https://open.spotify.com/track/1A5xuk7awjYIEnD3EHOFFq) - **iVy**
-4. [ラビット](https://open.spotify.com/track/2p9SL0ncS0ParHVp53MHjv) - **iVy**
-5. [セプタム](https://open.spotify.com/track/002dVEcPXK4lgt3exXoM8V) - **iVy**
+1. [しくみ](https://open.spotify.com/track/5fslvZcP7aYbFRGWbDDqfq) - **Kabanagu**
+2. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
+3. [お次は天気予報](https://open.spotify.com/track/0IibRmH4MqebYOhtfTPa6I) - **Yuka Nagase**
+4. [きらめく絆創膏](https://open.spotify.com/track/64ePq51JDZzsFxmBqlLwbB) - **名取さな**
+5. [A horde sleeping underground](https://open.spotify.com/track/1A5xuk7awjYIEnD3EHOFFq) - **iVy**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
 ### 🧑‍🎤 Top Artists (Spotify)
