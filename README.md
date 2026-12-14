@@ -6,9 +6,9 @@ https://htk0.github.io/atcoder/
 <!-- SPOTIFY_TOP_TRACKS:START -->
 1. [しくみ](https://open.spotify.com/track/5fslvZcP7aYbFRGWbDDqfq) - **Kabanagu**
 2. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
-3. [お次は天気予報](https://open.spotify.com/track/0IibRmH4MqebYOhtfTPa6I) - **Yuka Nagase**
-4. [きらめく絆創膏](https://open.spotify.com/track/64ePq51JDZzsFxmBqlLwbB) - **名取さな**
-5. [いつもより](https://open.spotify.com/track/2pACbuhXC1A7tArsVA9QHn) - **Kabanagu**
+3. [きらめく絆創膏](https://open.spotify.com/track/64ePq51JDZzsFxmBqlLwbB) - **名取さな**
+4. [お次は天気予報](https://open.spotify.com/track/0IibRmH4MqebYOhtfTPa6I) - **Yuka Nagase**
+5. [newcl.nf](https://open.spotify.com/track/1K1zJTnoEyVjFqnrm2RhQL) - **newfn**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
 ### 🧑‍🎤 Top Artists (Spotify)
