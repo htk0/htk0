@@ -16,6 +16,6 @@ https://htk0.github.io/atcoder/
 1. [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc)
 2. [Kabanagu](https://open.spotify.com/artist/5za1QX51X1jaDRmPL7Um7P)
 3. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
-4. [newfn](https://open.spotify.com/artist/5JLvnTQBgVDV9RsKhhoO2E)
-5. [kaza](https://open.spotify.com/artist/3FgHWvLCuvzP2j85oiXdHs)
+4. [kaza](https://open.spotify.com/artist/3FgHWvLCuvzP2j85oiXdHs)
+5. [newfn](https://open.spotify.com/artist/5JLvnTQBgVDV9RsKhhoO2E)
 <!-- SPOTIFY_TOP_ARTISTS:END -->
