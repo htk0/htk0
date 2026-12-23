@@ -8,7 +8,7 @@ https://htk0.github.io/atcoder/
 2. [しくみ](https://open.spotify.com/track/5fslvZcP7aYbFRGWbDDqfq) - **Kabanagu**
 3. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
 4. [newcl.nf](https://open.spotify.com/track/1K1zJTnoEyVjFqnrm2RhQL) - **newfn**
-5. [お次は天気予報](https://open.spotify.com/track/0IibRmH4MqebYOhtfTPa6I) - **Yuka Nagase**
+5. [J-POP (feat. 長谷川白紙)](https://open.spotify.com/track/6SYvPzndOC7FJUz1Cy96rC) - **kamome sano, Hakushi Hasegawa**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
 ### 🧑‍🎤 Top Artists (Spotify)
