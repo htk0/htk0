@@ -13,8 +13,8 @@ https://htk0.github.io/atcoder/
 
 ### 🧑‍🎤 Top Artists (Spotify)
 <!-- SPOTIFY_TOP_ARTISTS:START -->
-1. [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc)
-2. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
+1. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
+2. [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc)
 3. [newfn](https://open.spotify.com/artist/5JLvnTQBgVDV9RsKhhoO2E)
 4. [Kabanagu](https://open.spotify.com/artist/5za1QX51X1jaDRmPL7Um7P)
 5. [kaza](https://open.spotify.com/artist/3FgHWvLCuvzP2j85oiXdHs)
