@@ -5,9 +5,9 @@ https://htk0.github.io/atcoder/
 ### 🎧 Recent Favorite Tracks (Spotify)
 <!-- SPOTIFY_TOP_TRACKS:START -->
 1. [きらめく絆創膏](https://open.spotify.com/track/64ePq51JDZzsFxmBqlLwbB) - **名取さな**
-2. [newcl.nf](https://open.spotify.com/track/1K1zJTnoEyVjFqnrm2RhQL) - **newfn**
-3. [J-POP (feat. 長谷川白紙)](https://open.spotify.com/track/6SYvPzndOC7FJUz1Cy96rC) - **kamome sano, Hakushi Hasegawa**
-4. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
+2. [J-POP (feat. 長谷川白紙)](https://open.spotify.com/track/6SYvPzndOC7FJUz1Cy96rC) - **kamome sano, Hakushi Hasegawa**
+3. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
+4. [newcl.nf](https://open.spotify.com/track/1K1zJTnoEyVjFqnrm2RhQL) - **newfn**
 5. [チュパカブラ](https://open.spotify.com/track/227H2XVRrGnicyOI3CqKN0) - **newfn**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
