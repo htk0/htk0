@@ -8,14 +8,14 @@ https://htk0.github.io/atcoder/
 2. [J-POP (feat. 長谷川白紙)](https://open.spotify.com/track/6SYvPzndOC7FJUz1Cy96rC) - **kamome sano, Hakushi Hasegawa**
 3. [アトラン紀行](https://open.spotify.com/track/3N4QYoCdyi4rpLx6duNhtq) - **iVy**
 4. [newcl.nf](https://open.spotify.com/track/1K1zJTnoEyVjFqnrm2RhQL) - **newfn**
-5. [チュパカブラ](https://open.spotify.com/track/227H2XVRrGnicyOI3CqKN0) - **newfn**
+5. [52hz](https://open.spotify.com/track/1I4n8VUAiweW344YraM9qt) - **newfn**
 <!-- SPOTIFY_TOP_TRACKS:END -->
 
 ### 🧑‍🎤 Top Artists (Spotify)
 <!-- SPOTIFY_TOP_ARTISTS:START -->
 1. [Hakushi Hasegawa](https://open.spotify.com/artist/5DZqDIAqRSN8mBM0DoQwoi)
 2. [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc)
-3. [newfn](https://open.spotify.com/artist/5JLvnTQBgVDV9RsKhhoO2E)
-4. [Yuka Nagase](https://open.spotify.com/artist/4eEVWfAuVUPgwMXWQiD4zX)
+3. [Yuka Nagase](https://open.spotify.com/artist/4eEVWfAuVUPgwMXWQiD4zX)
+4. [newfn](https://open.spotify.com/artist/5JLvnTQBgVDV9RsKhhoO2E)
 5. [名取さな](https://open.spotify.com/artist/6vaswgRC6lAZjayit6YfvX)
 <!-- SPOTIFY_TOP_ARTISTS:END -->
